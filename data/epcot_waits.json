@@ -6163,5 +6163,14 @@
     "average_wait_minutes": null,
     "rides_open": 0,
     "rides_closed": 21
+  },
+  {
+    "timestamp_utc": "2026-11-28T17:58:31.632008+00:00",
+    "date": "2026-11-28",
+    "hour_utc": 17,
+    "day_of_week": "Saturday",
+    "average_wait_minutes": 19.7,
+    "rides_open": 19,
+    "rides_closed": 2
   }
 ]
